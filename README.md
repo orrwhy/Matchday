@@ -1,6 +1,6 @@
 # Matchday for Android TV
 
-[Download Matchday 1.3.1](https://raw.githubusercontent.com/orrwhy/Matchday/main/Matchday-5.apk)
+[Download Matchday 1.3.2](https://raw.githubusercontent.com/orrwhy/Matchday/main/Matchday-6.apk)
 
 Install over 1.2 or 1.3 to retain saved matches and searches. Android 8 or later is required. Use only with content you are authorised to watch.
 
