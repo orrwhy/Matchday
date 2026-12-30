@@ -1,8 +1,8 @@
 # Matchday for Android TV
 
-[Download Matchday 1.3](https://raw.githubusercontent.com/orrwhy/Matchday/main/Matchday-4.apk)
+[Download Matchday 1.3.1](https://raw.githubusercontent.com/orrwhy/Matchday/main/Matchday-5.apk)
 
-Install over 1.2 to retain saved matches and searches. Android 8 or later is required. Use only with content you are authorised to watch.
+Install over 1.2 or 1.3 to retain saved matches and searches. Android 8 or later is required. Use only with content you are authorised to watch.
 
 Select All Sources to filter the schedule. Choose Settings to set a preferred source or check for updates. Hold OK on a fixture to pin it. For paired fixtures, Menu switches sources during playback. Some events require Play in the website player. Live status is based on scheduled times and does not confirm playback.
 
